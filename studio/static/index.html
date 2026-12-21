@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SubQ × Blender Studio</title>
+  <meta name="description" content="Turn a text brief into a rendered 3D scene with SubQ Savant and Blender." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%23151a21'/%3E%3Cpath d='M24 8l13 7.5v15L24 38 11 30.5v-15L24 8z' fill='none' stroke='%23ff8a3d' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M11 15.5L24 23l13-7.5M24 23v15' fill='none' stroke='%23ff8a3d' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ccircle cx='24' cy='23' r='3' fill='%23ffb86b'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="aura aura-a" aria-hidden="true"></div>
+  <div class="aura aura-b" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="46" height="46" fill="none">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="48" y2="48">
+              <stop offset="0" stop-color="#ffc37a" />
+              <stop offset="1" stop-color="#ff6a00" />
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="46" height="46" rx="13" fill="#151a21" stroke="rgba(255,255,255,0.1)" />
+          <path d="M24 8l13 7.5v15L24 38 11 30.5v-15L24 8z" stroke="url(#brandGrad)" stroke-width="2" stroke-linejoin="round" />
+          <path d="M11 15.5L24 23l13-7.5M24 23v15" stroke="url(#brandGrad)" stroke-width="2" stroke-linejoin="round" />
+          <circle cx="24" cy="23" r="3.2" fill="#ffb86b" />
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>SubQ <span class="times">×</span> Blender <span class="thin">Studio</span></h1>
+        <p class="tagline">One sentence in. A rendered 3D world out.</p>
+      </div>
+    </div>
+    <div class="engine-chip" id="engineChip" title="Active generation engine">
+      <span class="chip-dot"></span>
+      <span id="engineChipText">Connecting…</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <div class="main-col">
+      <section class="card composer">
+        <div class="card-head">
+          <div class="head-left">
+            <span class="eyebrow">Creative brief</span>
+            <h2>What should the 3D scene be?</h2>
+          </div>
+          <span class="mini-badge">Text → 3D</span>
+        </div>
+        <textarea id="prompt" rows="4" spellcheck="false" placeholder="Describe the scene you want to see. Example: a brass clockwork orrery on an astronomer's desk by candlelight, rich walnut, glass lenses, warm rim light."></textarea>
+        <div class="ideas" id="ideas"></div>
+
+        <div class="controls">
+          <div class="control-group">
+            <span class="control-label">Render size</span>
+            <div class="segmented" id="qualityGroup" role="group" aria-label="Render size"></div>
+          </div>
+          <div class="control-group">
+            <span class="control-label">Art-direction passes</span>
+            <div class="stepper" role="group" aria-label="Art-direction passes">
+              <button type="button" id="roundsMinus" aria-label="Fewer passes">−</button>
+              <span id="roundsValue">1</span>
+              <button type="button" id="roundsPlus" aria-label="More passes">+</button>
+            </div>
+          </div>
+          <div class="effort-pill" title="Reasoning effort sent to the SubQ API">
+            <span class="bolt">⚡</span> Savant · max effort
+          </div>
+        </div>
+
+        <button id="generate" class="generate-btn" type="button">
+          <span class="btn-spinner" id="btnSpinner" hidden></span>
+          <span id="generateLabel">Generate 3D scene</span>
+          <span class="btn-arrow">→</span>
+        </button>
+        <p class="hint">Savant writes the Blender scene, Blender renders it, then Savant looks at its own render and art-directs the next pass.</p>
+        <div id="formError" class="form-error" hidden></div>
+      </section>
+
+      <section class="card live" id="liveCard" hidden>
+        <div class="live-head">
+          <div class="live-title">
+            <span class="pulse" id="livePulse"></span>
+            <span id="liveStage">Queued</span>
+          </div>
+          <div class="live-meta" id="liveMeta"></div>
+        </div>
+        <div class="track" id="track">
+          <div class="track-step" data-stage="concept"><span>1</span>Design</div>
+          <div class="track-step" data-stage="rendering"><span>2</span>Build &amp; render</div>
+          <div class="track-step" data-stage="refining"><span>3</span>Art direction</div>
+          <div class="track-step" data-stage="done"><span>4</span>Done</div>
+        </div>
+        <div class="brief-echo" id="briefEcho"></div>
+        <div class="log" id="log" aria-live="polite"></div>
+      </section>
+
+      <section id="results" class="results"></section>
+    </div>
+
+    <aside class="side-col">
+      <section class="card history">
+        <div class="card-head">
+          <div class="head-left">
+            <span class="eyebrow">Gallery</span>
+            <h2>Generated scenes</h2>
+          </div>
+          <span class="count" id="historyCount">0</span>
+        </div>
+        <div id="historyList" class="history-list"></div>
+        <div id="historyEmpty" class="empty">Nothing yet. Your generated scenes will appear here.</div>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    Local studio · <span id="footVersion">v1.0.0</span> · renders saved in <code id="footOutputs">outputs</code>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
