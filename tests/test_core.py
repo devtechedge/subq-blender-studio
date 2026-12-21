@@ -177,8 +177,8 @@ class KeyTests(unittest.TestCase):
                 os.environ["SUBQ_API_KEY"] = old
 
     def test_mask_hides_secret(self):
-        masked = mask_key("sk-proj-abcdefghijklmnop")
-        self.assertNotIn("abcdefghijklmnop", masked)
+        masked = mask_key("demo-token-abcdefghijklmn")
+        self.assertNotIn("abcdefghijklmn", masked)
         self.assertIn("len 24", masked)
         self.assertEqual(mask_key(None), "(not set)")
 
