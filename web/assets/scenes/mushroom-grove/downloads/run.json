@@ -1,0 +1,234 @@
+{
+  "id": "20261221-182513-a-bioluminescent-mushroom-gr",
+  "app": "SubQ Blender Studio",
+  "app_version": "1.0.0",
+  "prompt": "A bioluminescent mushroom grove at midnight: towering glowing mushrooms with translucent caps, a carpet of tiny luminous fungi, fireflies drifting through mist, mossy rocks and a narrow reflecting stream, cyan, violet and warm amber bioluminescence, volumetric fog, cinematic depth, ultra-detailed.",
+  "status": "done",
+  "stage": "done",
+  "created_at": "2026-12-21T18:25:13+05:30",
+  "updated_at": "2026-12-21T18:46:46+05:30",
+  "started_at": "2026-12-21T18:25:13+05:30",
+  "finished_at": "2026-12-21T18:46:46+05:30",
+  "elapsed_s": 1293.7,
+  "config": {
+    "model": "subq-savant-latest",
+    "effort": "max",
+    "rounds": 1,
+    "quality": "standard",
+    "width": 1280,
+    "height": 720,
+    "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+    "base_url": "https://api.subq.ai/v1"
+  },
+  "rounds": [
+    {
+      "index": 1,
+      "kind": "concept",
+      "title": "Concept",
+      "status": "ok",
+      "started_at": "2026-12-21T18:25:13+05:30",
+      "finished_at": "2026-12-21T18:35:28+05:30",
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-21T18:25:13+05:30",
+          "status": "ok",
+          "latency_s": 520.89,
+          "usage": {
+            "prompt_tokens": 2226,
+            "completion_tokens": 95561,
+            "reasoning_tokens": 76553,
+            "total_tokens": 97787
+          },
+          "response_id": "chatcmpl-mxxa2acb_n6do60",
+          "finish_reason": "stop",
+          "scene_py": "rounds/round-01/scene.py",
+          "blender_returncode": 0,
+          "blender_elapsed_s": 94.0,
+          "finished_at": "2026-12-21T18:35:28+05:30"
+        }
+      ],
+      "usage": {
+        "calls": 1,
+        "prompt_tokens": 2226,
+        "completion_tokens": 95561,
+        "reasoning_tokens": 76553,
+        "total_tokens": 97787
+      },
+      "render": "rounds/round-01/render.png",
+      "blend": "rounds/round-01/scene.blend",
+      "glb": "rounds/round-01/scene.glb",
+      "scene_py": "rounds/round-01/scene.py",
+      "log": "rounds/round-01/blender.log",
+      "render_s": 90.19,
+      "blender_elapsed_s": 94.0,
+      "stats": {
+        "engine": "BLENDER_EEVEE",
+        "camera": "HeroCam",
+        "lens_mm": 28.0,
+        "objects": 86,
+        "meshes": 72,
+        "materials": 29,
+        "lights": 13,
+        "render_size": [
+          1280,
+          720
+        ],
+        "eevee_samples": 48
+      },
+      "error": "",
+      "total_s": 614.96
+    },
+    {
+      "index": 2,
+      "kind": "refine",
+      "title": "Art-direction pass 1",
+      "status": "ok",
+      "started_at": "2026-12-21T18:35:28+05:30",
+      "finished_at": "2026-12-21T18:46:46+05:30",
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-21T18:35:28+05:30",
+          "status": "ok",
+          "latency_s": 614.48,
+          "usage": {
+            "prompt_tokens": 21899,
+            "completion_tokens": 120900,
+            "reasoning_tokens": 94549,
+            "total_tokens": 142799
+          },
+          "response_id": "chatcmpl-mxxafhe5_pncxlj",
+          "finish_reason": "stop",
+          "scene_py": "rounds/round-02/scene.py",
+          "blender_returncode": 0,
+          "blender_elapsed_s": 64.03,
+          "finished_at": "2026-12-21T18:46:46+05:30"
+        }
+      ],
+      "usage": {
+        "calls": 1,
+        "prompt_tokens": 21899,
+        "completion_tokens": 120900,
+        "reasoning_tokens": 94549,
+        "total_tokens": 142799
+      },
+      "render": "rounds/round-02/render.png",
+      "blend": "rounds/round-02/scene.blend",
+      "glb": "rounds/round-02/scene.glb",
+      "scene_py": "rounds/round-02/scene.py",
+      "log": "rounds/round-02/blender.log",
+      "render_s": 60.57,
+      "blender_elapsed_s": 64.03,
+      "stats": {
+        "engine": "BLENDER_EEVEE",
+        "camera": "HeroCam",
+        "lens_mm": 28.0,
+        "objects": 126,
+        "meshes": 111,
+        "materials": 36,
+        "lights": 14,
+        "render_size": [
+          1280,
+          720
+        ],
+        "eevee_samples": 48
+      },
+      "error": "",
+      "total_s": 678.68
+    }
+  ],
+  "final": {
+    "round": 2,
+    "title": "Art-direction pass 1",
+    "render": "final/hero.png",
+    "blend": "final/scene.blend",
+    "glb": "final/scene.glb",
+    "scene_py": "final/scene.py",
+    "stats": {
+      "engine": "BLENDER_EEVEE",
+      "camera": "HeroCam",
+      "lens_mm": 28.0,
+      "objects": 126,
+      "meshes": 111,
+      "materials": 36,
+      "lights": 14,
+      "render_size": [
+        1280,
+        720
+      ],
+      "eevee_samples": 48
+    },
+    "render_s": 60.57
+  },
+  "usage": {
+    "calls": 2,
+    "prompt_tokens": 24125,
+    "completion_tokens": 216461,
+    "reasoning_tokens": 171102,
+    "total_tokens": 240586
+  },
+  "events": [
+    {
+      "t": "18:25:13",
+      "kind": "info",
+      "message": "Started subq-savant-latest at max effort: 2 render(s) planned at 1280x720 (standard)",
+      "elapsed_s": 0.0
+    },
+    {
+      "t": "18:25:13",
+      "kind": "info",
+      "message": "Round 1/2 - Concept: asking subq-savant-latest (max effort) to design the scene",
+      "elapsed_s": 0.0
+    },
+    {
+      "t": "18:33:54",
+      "kind": "info",
+      "message": "subq-savant-latest replied in 520.89s (95561 output tokens, 76553 reasoning tokens)",
+      "elapsed_s": 520.9
+    },
+    {
+      "t": "18:33:54",
+      "kind": "info",
+      "message": "Blender: building the scene and rendering 1280x720 (attempt 1, up to 1200s)",
+      "elapsed_s": 521.0
+    },
+    {
+      "t": "18:35:28",
+      "kind": "success",
+      "message": "Round 1 render saved in 94.0s total (90.19s render, BLENDER_EEVEE, 86 objects)",
+      "elapsed_s": 615.0
+    },
+    {
+      "t": "18:35:28",
+      "kind": "info",
+      "message": "Round 2/2 - Art-direction pass 1: asking subq-savant-latest (max effort) to study the render and rewrite the scene",
+      "elapsed_s": 615.0
+    },
+    {
+      "t": "18:45:42",
+      "kind": "info",
+      "message": "subq-savant-latest replied in 614.48s (120900 output tokens, 94549 reasoning tokens)",
+      "elapsed_s": 1229.6
+    },
+    {
+      "t": "18:45:42",
+      "kind": "info",
+      "message": "Blender: building the scene and rendering 1280x720 (attempt 1, up to 1200s)",
+      "elapsed_s": 1229.6
+    },
+    {
+      "t": "18:46:46",
+      "kind": "success",
+      "message": "Round 2 render saved in 64.03s total (60.57s render, BLENDER_EEVEE, 126 objects)",
+      "elapsed_s": 1293.6
+    },
+    {
+      "t": "18:46:46",
+      "kind": "success",
+      "message": "Done. Final image from round 2 saved to final/hero.png (2 model calls, 216461 output tokens, 171102 reasoning tokens, 1293.7s total)",
+      "elapsed_s": 1293.7
+    }
+  ],
+  "error": ""
+}

@@ -1,0 +1,191 @@
+{
+  "id": "20261221-174445-a-cinematic-macro-still-life",
+  "app": "SubQ Blender Studio",
+  "app_version": "1.0.0",
+  "prompt": "A cinematic macro still life of an antique brass orrery on a mahogany astronomer's desk at night: engraved interlocking gears, tiny planets on gilded arms, a glass dome catching candlelight, a leather-bound journal, a brass magnifying glass, and a warm candle on the left with cool moonlight through a tall window on the right. Polished brass, dark walnut, amber glass, worn leather. Dramatic chiaroscuro lighting, shallow depth of field, dust motes, photorealistic, ultra-detailed.",
+  "status": "done",
+  "stage": "done",
+  "created_at": "2026-12-21T17:44:45+05:30",
+  "updated_at": "2026-12-21T17:55:39+05:30",
+  "started_at": "2026-12-21T17:44:45+05:30",
+  "finished_at": "2026-12-21T17:55:39+05:30",
+  "elapsed_s": 653.7,
+  "config": {
+    "model": "subq-savant-latest",
+    "effort": "max",
+    "rounds": 0,
+    "quality": "standard",
+    "width": 1280,
+    "height": 720,
+    "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+    "base_url": "https://api.subq.ai/v1"
+  },
+  "rounds": [
+    {
+      "index": 1,
+      "kind": "concept",
+      "title": "Concept",
+      "status": "ok",
+      "started_at": "2026-12-21T17:44:45+05:30",
+      "finished_at": "2026-12-21T17:55:39+05:30",
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-21T17:44:45+05:30",
+          "status": "error",
+          "latency_s": 538.27,
+          "usage": {
+            "prompt_tokens": 2275,
+            "completion_tokens": 106483,
+            "reasoning_tokens": 88523,
+            "total_tokens": 108758
+          },
+          "response_id": "chatcmpl-mxx8ma5m_r1e125",
+          "finish_reason": "stop",
+          "scene_py": "rounds/round-01/scene.py",
+          "blender_returncode": 1,
+          "blender_elapsed_s": 1.82,
+          "error": "Blender exit code 1.\nTraceback (most recent call last):\n  File \"C:\\Users\\Devayan Mandal\\Documents\\GitHub\\subq-blender-studio\\studio\\render_harness.py\", line 52, in main\n    runpy.run_path(script, run_name=\"__main__\")\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\Devayan Mandal\\Documents\\GitHub\\subq-blender-studio\\outputs\\20261221-174445-a-cinematic-macro-still-life\\rounds\\round-01\\scene.py\", line 553, in <module>\n    make_box(\"DeskTop\", (3.40, 1.95, 0.085), (0.0, 0.20, DESK_TOP - 0.0425),\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n              MAT_MAHOGANY_DESK, bevel=0.012, bevel_segments=3)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: make_box() got an unexpected keyword argument 'bevel_segments'\n",
+          "finished_at": "2026-12-21T17:53:45+05:30"
+        },
+        {
+          "attempt": 2,
+          "started_at": "2026-12-21T17:53:45+05:30",
+          "status": "ok",
+          "latency_s": 83.52,
+          "usage": {
+            "prompt_tokens": 20605,
+            "completion_tokens": 22175,
+            "reasoning_tokens": 4219,
+            "total_tokens": 42780
+          },
+          "response_id": "chatcmpl-mxx8xvmf_rklqck",
+          "finish_reason": "stop",
+          "scene_py": "rounds/round-01/scene.py",
+          "blender_returncode": 0,
+          "blender_elapsed_s": 29.99,
+          "finished_at": "2026-12-21T17:55:39+05:30"
+        }
+      ],
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 22880,
+        "completion_tokens": 128658,
+        "reasoning_tokens": 92742,
+        "total_tokens": 151538
+      },
+      "render": "rounds/round-01/render.png",
+      "blend": "rounds/round-01/scene.blend",
+      "glb": "rounds/round-01/scene.glb",
+      "scene_py": "rounds/round-01/scene.py",
+      "log": "rounds/round-01/blender.log",
+      "render_s": 27.24,
+      "blender_elapsed_s": 29.99,
+      "stats": {
+        "engine": "CYCLES",
+        "camera": "HeroCamera",
+        "lens_mm": 42.0,
+        "objects": 159,
+        "meshes": 154,
+        "materials": 41,
+        "lights": 4,
+        "render_size": [
+          1280,
+          720
+        ],
+        "cycles_samples": 48,
+        "cycles_denoise": true
+      },
+      "error": "",
+      "total_s": 653.69
+    }
+  ],
+  "final": {
+    "round": 1,
+    "title": "Concept",
+    "render": "final/hero.png",
+    "blend": "final/scene.blend",
+    "glb": "final/scene.glb",
+    "scene_py": "final/scene.py",
+    "stats": {
+      "engine": "CYCLES",
+      "camera": "HeroCamera",
+      "lens_mm": 42.0,
+      "objects": 159,
+      "meshes": 154,
+      "materials": 41,
+      "lights": 4,
+      "render_size": [
+        1280,
+        720
+      ],
+      "cycles_samples": 48,
+      "cycles_denoise": true
+    },
+    "render_s": 27.24
+  },
+  "usage": {
+    "calls": 2,
+    "prompt_tokens": 22880,
+    "completion_tokens": 128658,
+    "reasoning_tokens": 92742,
+    "total_tokens": 151538
+  },
+  "events": [
+    {
+      "t": "17:44:45",
+      "kind": "info",
+      "message": "Started subq-savant-latest at max effort: 1 render(s) planned at 1280x720 (standard)",
+      "elapsed_s": 0.0
+    },
+    {
+      "t": "17:44:45",
+      "kind": "info",
+      "message": "Round 1/1 - Concept: asking subq-savant-latest (max effort) to design the scene",
+      "elapsed_s": 0.0
+    },
+    {
+      "t": "17:53:44",
+      "kind": "info",
+      "message": "subq-savant-latest replied in 538.27s (106483 output tokens, 88523 reasoning tokens)",
+      "elapsed_s": 538.3
+    },
+    {
+      "t": "17:53:44",
+      "kind": "info",
+      "message": "Blender: building the scene and rendering 1280x720 (attempt 1, up to 1200s)",
+      "elapsed_s": 538.3
+    },
+    {
+      "t": "17:53:45",
+      "kind": "error",
+      "message": "Blender attempt 1 failed: Blender exit code 1.",
+      "elapsed_s": 540.2
+    },
+    {
+      "t": "17:55:09",
+      "kind": "info",
+      "message": "subq-savant-latest replied in 83.52s (22175 output tokens, 4219 reasoning tokens)",
+      "elapsed_s": 623.7
+    },
+    {
+      "t": "17:55:09",
+      "kind": "info",
+      "message": "Blender: building the scene and rendering 1280x720 (attempt 2, up to 1200s)",
+      "elapsed_s": 623.7
+    },
+    {
+      "t": "17:55:39",
+      "kind": "success",
+      "message": "Round 1 render saved in 29.99s total (27.24s render, CYCLES, 159 objects)",
+      "elapsed_s": 653.7
+    },
+    {
+      "t": "17:55:39",
+      "kind": "success",
+      "message": "Done. Final image from round 1 saved to final/hero.png (2 model calls, 128658 output tokens, 92742 reasoning tokens, 653.7s total)",
+      "elapsed_s": 653.7
+    }
+  ],
+  "error": ""
+}

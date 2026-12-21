@@ -1,0 +1,589 @@
+{
+  "app": "SubQ Blender Studio",
+  "generated_from": "outputs/*/run.json",
+  "model": "subq-savant-latest",
+  "effort": "max",
+  "scenes": [
+    {
+      "slug": "orrery-hero",
+      "run_id": "20261221-180007-a-cinematic-macro-still-life",
+      "title": "The Astronomer's Orrery",
+      "tagline": "A brass orrery under a glass cloche on a moonlit desk, art-directed across two passes.",
+      "accent": "#ffb45e",
+      "prompt": "A cinematic macro still life of an antique brass orrery on a mahogany astronomer's desk at night: engraved interlocking gears, tiny planets on gilded arms, a glass dome catching candlelight, a leather-bound journal, a brass magnifying glass, and a warm candle on the left with cool moonlight through a tall window on the right. Polished brass, dark walnut, amber glass, worn leather. Dramatic chiaroscuro lighting, shallow depth of field, dust motes, photorealistic, ultra-detailed.",
+      "status": "done",
+      "quality": "hero",
+      "width": 1920,
+      "height": 1080,
+      "refinements": 1,
+      "elapsed_s": 1369.7,
+      "model": "subq-savant-latest",
+      "effort": "max",
+      "engine": "CYCLES",
+      "engine_label": "Cycles",
+      "samples": 48,
+      "objects": 195,
+      "meshes": 176,
+      "materials": 38,
+      "lights": 6,
+      "lens_mm": 42.0,
+      "render_s": 204.13,
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 23396,
+        "completion_tokens": 218164,
+        "reasoning_tokens": 173631,
+        "total_tokens": 241560
+      },
+      "final": {
+        "image": "assets/scenes/orrery-hero/final.webp",
+        "thumb": "assets/scenes/orrery-hero/final-thumb.webp",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 143004,
+        "round": 2
+      },
+      "downloads": {
+        "png": "assets/scenes/orrery-hero/downloads/hero.png",
+        "blend": "assets/scenes/orrery-hero/downloads/scene.blend",
+        "glb": "assets/scenes/orrery-hero/downloads/scene.glb",
+        "script": "assets/scenes/orrery-hero/downloads/scene.py",
+        "run": "assets/scenes/orrery-hero/downloads/run.json"
+      },
+      "sizes": {
+        "png": 2405706,
+        "blend": 501733,
+        "glb": 1247364,
+        "script": 69595,
+        "run": 7140
+      },
+      "has_glb": true,
+      "viewer_glb": "assets/scenes/orrery-hero/viewer.glb",
+      "viewer_focus": {
+        "min": [
+          -1.7,
+          -0.075,
+          -2.97
+        ],
+        "max": [
+          1.7,
+          0.6071,
+          1.015
+        ],
+        "objects": 162
+      },
+      "viewer": {
+        "ok": true,
+        "bytes": 1248348,
+        "resolved": 20,
+        "constant": 16,
+        "unresolved": [],
+        "removed": [
+          "NightSky"
+        ],
+        "emission_clamped": [
+          [
+            "DustCool",
+            2.2
+          ],
+          [
+            "DustWarm",
+            2.4
+          ],
+          [
+            "Flame",
+            26.0
+          ],
+          [
+            "FlameCore",
+            65.0
+          ],
+          [
+            "GoldGlow",
+            3.2
+          ],
+          [
+            "Moon",
+            2.2
+          ]
+        ],
+        "emission_resolved": [
+          [
+            "Flame",
+            [
+              1.0,
+              0.611,
+              0.362
+            ]
+          ],
+          [
+            "FlameCore",
+            [
+              1.0,
+              0.855,
+              0.602
+            ]
+          ],
+          [
+            "Moon",
+            [
+              0.656,
+              0.713,
+              0.81
+            ]
+          ],
+          [
+            "NightSky",
+            [
+              0.188,
+              0.207,
+              0.246
+            ]
+          ]
+        ],
+        "focus": {
+          "min": [
+            -1.7,
+            -0.075,
+            -2.97
+          ],
+          "max": [
+            1.7,
+            0.6071,
+            1.015
+          ],
+          "objects": 162
+        }
+      },
+      "passes": [
+        {
+          "index": 1,
+          "kind": "concept",
+          "title": "Concept",
+          "image": "assets/scenes/orrery-hero/pass-01.webp",
+          "engine": "CYCLES",
+          "engine_label": "Cycles",
+          "samples": 48,
+          "objects": 149,
+          "meshes": 136,
+          "materials": 29,
+          "lights": 4,
+          "lens_mm": 42.0,
+          "render_s": 81.24,
+          "blender_s": 84.06,
+          "model_s": 505.12,
+          "attempts": 1,
+          "note": "",
+          "usage": {
+            "calls": 1,
+            "prompt_tokens": 2275,
+            "completion_tokens": 102738,
+            "reasoning_tokens": 84550,
+            "total_tokens": 105013
+          },
+          "html_render": "outputs/20261221-180007-a-cinematic-macro-still-life/rounds/round-01/render.png"
+        },
+        {
+          "index": 2,
+          "kind": "refine",
+          "title": "Art-direction pass 1",
+          "image": "assets/scenes/orrery-hero/pass-02.webp",
+          "engine": "CYCLES",
+          "engine_label": "Cycles",
+          "samples": 48,
+          "objects": 195,
+          "meshes": 176,
+          "materials": 38,
+          "lights": 6,
+          "lens_mm": 42.0,
+          "render_s": 204.13,
+          "blender_s": 208.18,
+          "model_s": 571.98,
+          "attempts": 1,
+          "note": "",
+          "usage": {
+            "calls": 1,
+            "prompt_tokens": 21121,
+            "completion_tokens": 115426,
+            "reasoning_tokens": 89081,
+            "total_tokens": 136547
+          },
+          "html_render": "outputs/20261221-180007-a-cinematic-macro-still-life/rounds/round-02/render.png"
+        }
+      ]
+    },
+    {
+      "slug": "mushroom-grove",
+      "run_id": "20261221-182513-a-bioluminescent-mushroom-gr",
+      "title": "Bioluminescent Grove",
+      "tagline": "A midnight mushroom grove in EEVEE, pushed from pastel haze to dramatic glow.",
+      "accent": "#7ce8ff",
+      "prompt": "A bioluminescent mushroom grove at midnight: towering glowing mushrooms with translucent caps, a carpet of tiny luminous fungi, fireflies drifting through mist, mossy rocks and a narrow reflecting stream, cyan, violet and warm amber bioluminescence, volumetric fog, cinematic depth, ultra-detailed.",
+      "status": "done",
+      "quality": "standard",
+      "width": 1280,
+      "height": 720,
+      "refinements": 1,
+      "elapsed_s": 1293.7,
+      "model": "subq-savant-latest",
+      "effort": "max",
+      "engine": "BLENDER_EEVEE",
+      "engine_label": "EEVEE",
+      "samples": 48,
+      "objects": 126,
+      "meshes": 111,
+      "materials": 36,
+      "lights": 14,
+      "lens_mm": 28.0,
+      "render_s": 60.57,
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 24125,
+        "completion_tokens": 216461,
+        "reasoning_tokens": 171102,
+        "total_tokens": 240586
+      },
+      "final": {
+        "image": "assets/scenes/mushroom-grove/final.webp",
+        "thumb": "assets/scenes/mushroom-grove/final-thumb.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 100960,
+        "round": 2
+      },
+      "downloads": {
+        "png": "assets/scenes/mushroom-grove/downloads/hero.png",
+        "blend": "assets/scenes/mushroom-grove/downloads/scene.blend",
+        "glb": "assets/scenes/mushroom-grove/downloads/scene.glb",
+        "script": "assets/scenes/mushroom-grove/downloads/scene.py",
+        "run": "assets/scenes/mushroom-grove/downloads/run.json"
+      },
+      "sizes": {
+        "png": 1205463,
+        "blend": 2491165,
+        "glb": 3627060,
+        "script": 71529,
+        "run": 6881
+      },
+      "has_glb": true,
+      "viewer_glb": "assets/scenes/mushroom-grove/viewer.glb",
+      "viewer_focus": {
+        "min": [
+          -17.0,
+          -0.7562,
+          -30.0
+        ],
+        "max": [
+          17.0,
+          10.9046,
+          13.0
+        ],
+        "objects": 109
+      },
+      "viewer": {
+        "ok": true,
+        "bytes": 3625720,
+        "resolved": 11,
+        "constant": 23,
+        "unresolved": [],
+        "removed": [
+          "Vol_GroundMist",
+          "Vol_FarFog"
+        ],
+        "emission_clamped": [
+          [
+            "Mat_Firefly_Amber",
+            38.0
+          ],
+          [
+            "Mat_Firefly_Cyan",
+            34.0
+          ],
+          [
+            "Mat_GroundGlow_Amber",
+            2.8
+          ],
+          [
+            "Mat_GroundGlow_Cyan",
+            3.0
+          ],
+          [
+            "Mat_GroundGlow_Violet",
+            3.0
+          ],
+          [
+            "Mat_Spore_Amber",
+            5.0
+          ],
+          [
+            "Mat_Spore_Cyan",
+            5.5
+          ],
+          [
+            "Mat_Spore_Violet",
+            5.5
+          ],
+          [
+            "Mat_Tiny_Amber",
+            3.2
+          ],
+          [
+            "Mat_Tiny_Cyan",
+            3.4
+          ],
+          [
+            "Mat_Tiny_Violet",
+            3.6
+          ]
+        ],
+        "emission_resolved": [
+          [
+            "Mat_BG_Cap_Cyan",
+            [
+              0.02,
+              0.092,
+              0.153
+            ]
+          ],
+          [
+            "Mat_BG_Cap_Violet",
+            [
+              0.055,
+              0.07,
+              0.136
+            ]
+          ],
+          [
+            "Mat_Cap_Amber",
+            [
+              0.934,
+              0.31,
+              0.027
+            ]
+          ],
+          [
+            "Mat_Cap_Cyan",
+            [
+              0.106,
+              0.619,
+              0.77
+            ]
+          ],
+          [
+            "Mat_Cap_Violet",
+            [
+              0.418,
+              0.455,
+              0.789
+            ]
+          ],
+          [
+            "Mat_Water",
+            [
+              0.009,
+              0.027,
+              0.052
+            ]
+          ]
+        ],
+        "focus": {
+          "min": [
+            -17.0,
+            -0.7562,
+            -30.0
+          ],
+          "max": [
+            17.0,
+            10.9046,
+            13.0
+          ],
+          "objects": 109
+        }
+      },
+      "passes": [
+        {
+          "index": 1,
+          "kind": "concept",
+          "title": "Concept",
+          "image": "assets/scenes/mushroom-grove/pass-01.webp",
+          "engine": "BLENDER_EEVEE",
+          "engine_label": "EEVEE",
+          "samples": 48,
+          "objects": 86,
+          "meshes": 72,
+          "materials": 29,
+          "lights": 13,
+          "lens_mm": 28.0,
+          "render_s": 90.19,
+          "blender_s": 94.0,
+          "model_s": 520.89,
+          "attempts": 1,
+          "note": "",
+          "usage": {
+            "calls": 1,
+            "prompt_tokens": 2226,
+            "completion_tokens": 95561,
+            "reasoning_tokens": 76553,
+            "total_tokens": 97787
+          },
+          "html_render": "outputs/20261221-182513-a-bioluminescent-mushroom-gr/rounds/round-01/render.png"
+        },
+        {
+          "index": 2,
+          "kind": "refine",
+          "title": "Art-direction pass 1",
+          "image": "assets/scenes/mushroom-grove/pass-02.webp",
+          "engine": "BLENDER_EEVEE",
+          "engine_label": "EEVEE",
+          "samples": 48,
+          "objects": 126,
+          "meshes": 111,
+          "materials": 36,
+          "lights": 14,
+          "lens_mm": 28.0,
+          "render_s": 60.57,
+          "blender_s": 64.03,
+          "model_s": 614.48,
+          "attempts": 1,
+          "note": "",
+          "usage": {
+            "calls": 1,
+            "prompt_tokens": 21899,
+            "completion_tokens": 120900,
+            "reasoning_tokens": 94549,
+            "total_tokens": 142799
+          },
+          "html_render": "outputs/20261221-182513-a-bioluminescent-mushroom-gr/rounds/round-02/render.png"
+        }
+      ]
+    },
+    {
+      "slug": "orrery-quick",
+      "run_id": "20261221-174445-a-cinematic-macro-still-life",
+      "title": "Orrery, Quick Study",
+      "tagline": "The first single-pass run, including an automatic repair when the first script crashed.",
+      "accent": "#ff8a3d",
+      "prompt": "A cinematic macro still life of an antique brass orrery on a mahogany astronomer's desk at night: engraved interlocking gears, tiny planets on gilded arms, a glass dome catching candlelight, a leather-bound journal, a brass magnifying glass, and a warm candle on the left with cool moonlight through a tall window on the right. Polished brass, dark walnut, amber glass, worn leather. Dramatic chiaroscuro lighting, shallow depth of field, dust motes, photorealistic, ultra-detailed.",
+      "status": "done",
+      "quality": "standard",
+      "width": 1280,
+      "height": 720,
+      "refinements": 0,
+      "elapsed_s": 653.7,
+      "model": "subq-savant-latest",
+      "effort": "max",
+      "engine": "CYCLES",
+      "engine_label": "Cycles",
+      "samples": 48,
+      "objects": 159,
+      "meshes": 154,
+      "materials": 41,
+      "lights": 4,
+      "lens_mm": 42.0,
+      "render_s": 27.24,
+      "usage": {
+        "calls": 2,
+        "prompt_tokens": 22880,
+        "completion_tokens": 128658,
+        "reasoning_tokens": 92742,
+        "total_tokens": 151538
+      },
+      "final": {
+        "image": "assets/scenes/orrery-quick/final.webp",
+        "thumb": "assets/scenes/orrery-quick/final-thumb.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 60816,
+        "round": 1
+      },
+      "downloads": {
+        "png": "assets/scenes/orrery-quick/downloads/hero.png",
+        "blend": "assets/scenes/orrery-quick/downloads/scene.blend",
+        "glb": "assets/scenes/orrery-quick/downloads/scene.glb",
+        "script": "assets/scenes/orrery-quick/downloads/scene.py",
+        "run": "assets/scenes/orrery-quick/downloads/run.json"
+      },
+      "sizes": {
+        "png": 990214,
+        "blend": 436117,
+        "glb": 938596,
+        "script": 48344,
+        "run": 6799
+      },
+      "has_glb": true,
+      "viewer_glb": "assets/scenes/orrery-quick/viewer.glb",
+      "viewer_focus": {
+        "min": [
+          -1.7,
+          0.735,
+          -3.28
+        ],
+        "max": [
+          1.7,
+          2.0252,
+          0.775
+        ],
+        "objects": 141
+      },
+      "viewer": {
+        "ok": true,
+        "bytes": 938448,
+        "resolved": 14,
+        "constant": 20,
+        "unresolved": [],
+        "removed": [
+          "NightSky"
+        ],
+        "emission_clamped": [
+          [
+            "SunGold",
+            4.5
+          ]
+        ],
+        "emission_resolved": [],
+        "focus": {
+          "min": [
+            -1.7,
+            0.735,
+            -3.28
+          ],
+          "max": [
+            1.7,
+            2.0252,
+            0.775
+          ],
+          "objects": 141
+        }
+      },
+      "passes": [
+        {
+          "index": 1,
+          "kind": "concept",
+          "title": "Concept",
+          "image": "assets/scenes/orrery-quick/pass-01.webp",
+          "engine": "CYCLES",
+          "engine_label": "Cycles",
+          "samples": 48,
+          "objects": 159,
+          "meshes": 154,
+          "materials": 41,
+          "lights": 4,
+          "lens_mm": 42.0,
+          "render_s": 27.24,
+          "blender_s": 29.99,
+          "model_s": 621.79,
+          "attempts": 2,
+          "note": "TypeError: make_box() got an unexpected keyword argument 'bevel_segments'",
+          "usage": {
+            "calls": 2,
+            "prompt_tokens": 22880,
+            "completion_tokens": 128658,
+            "reasoning_tokens": 92742,
+            "total_tokens": 151538
+          },
+          "html_render": "outputs/20261221-174445-a-cinematic-macro-still-life/rounds/round-01/render.png"
+        }
+      ]
+    }
+  ]
+}
