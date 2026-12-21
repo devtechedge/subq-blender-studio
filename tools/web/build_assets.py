@@ -5,7 +5,7 @@ downloadable originals into web/assets/scenes/<slug>/, and emits
 web/assets/scenes.json which the page renders.
 
 Usage (from the project root):
-    python web/scripts/build_assets.py
+    python tools/web/build_assets.py
 """
 
 from __future__ import annotations
