@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SubQ × Blender Studio · One sentence in. A rendered 3D world out.</title>
+  <meta name="description" content="SubQ Savant at max reasoning effort writes a procedural Blender scene, Blender renders it headless, then Savant art-directs the next pass. Explore the renders and orbit the exported GLB files." />
+  <meta name="theme-color" content="#080a0e" />
+  <meta property="og:title" content="SubQ × Blender Studio" />
+  <meta property="og:description" content="One sentence in. A rendered 3D world out. Procedural Blender scenes authored and art-directed by SubQ Savant at max reasoning effort." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://subq-blender-studio.vercel.app/assets/social-preview.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SubQ × Blender Studio" />
+  <meta name="twitter:description" content="One sentence in. A rendered 3D world out." />
+  <meta name="twitter:image" content="https://subq-blender-studio.vercel.app/assets/social-preview.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <script src="theme-boot.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js",
+        "three/addons/": "./vendor/addons/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="SubQ Blender Studio home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="38" height="38" fill="none">
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="48" y2="48">
+                <stop offset="0" stop-color="#ffc37a" />
+                <stop offset="1" stop-color="#ff6a00" />
+              </linearGradient>
+            </defs>
+            <rect x="1" y="1" width="46" height="46" rx="13" fill="#151a21" stroke="rgba(255,255,255,0.12)" />
+            <path d="M24 8l13 7.5v15L24 38 11 30.5v-15L24 8z" stroke="url(#brandGrad)" stroke-width="2" stroke-linejoin="round" />
+            <path d="M11 15.5L24 23l13-7.5M24 23v15" stroke="url(#brandGrad)" stroke-width="2" stroke-linejoin="round" />
+            <circle cx="24" cy="23" r="3.2" fill="#ffb86b" />
+          </svg>
+        </span>
+        <span class="brand-text">SubQ <span class="times">×</span> Blender <span class="thin">Studio</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Sections">
+        <a href="#showcase">Showcase</a>
+        <a href="#viewer">3D viewer</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#local">Run locally</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7z" />
+          </svg>
+        </button>
+        <a class="header-link" href="https://github.com/devtechedge/subq-blender-studio" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" width="17" height="17" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/scenes/orrery-hero/final.webp" alt="" fetchpriority="high" />
+      </div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <p class="eyebrow hero-eyebrow"><span class="pulse-dot"></span>Text → procedural Blender → rendered still</p>
+        <h1>One sentence in.<br /><span class="grad">A rendered 3D world out.</span></h1>
+        <p class="lede">
+          SubQ Savant at max reasoning effort writes a complete Blender Python scene. Blender builds it headless,
+          saves the <code>.blend</code>, exports a <code>.glb</code> and renders the still. Then Savant looks at its own
+          render, critiques it, and art-directs the next pass.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#showcase">Explore the renders <span aria-hidden="true">↓</span></a>
+          <a class="btn ghost" href="#viewer">Orbit the 3D exports</a>
+          <a class="btn ghost" href="https://github.com/devtechedge/subq-blender-studio" target="_blank" rel="noopener">View source</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Generated scenes</dt><dd>3</dd></div>
+          <div><dt>Render engines</dt><dd>Cycles + EEVEE</dd></div>
+          <div><dt>Headless Blender</dt><dd>5.3.1 ARM64</dd></div>
+          <div><dt>Unit tests</dt><dd>31</dd></div>
+        </dl>
+      </div>
+      <div class="hero-fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- ================= SHOWCASE ================= -->
+    <section class="section" id="showcase">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">01 · Showcase</p>
+          <h2>Generated from a prompt, rendered by Blender</h2>
+          <p class="section-sub">
+            Every image below is a real render from a studio run. Where two passes exist, drag the divider to compare
+            the first concept with the art-directed pass. Downloads are the untouched PNG, <code>.blend</code>,
+            <code>.glb</code> and <code>scene.py</code>.
+          </p>
+        </div>
+        <div id="scenes" class="scenes" aria-live="polite">
+          <div class="loading-card">Loading generated scenes…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3D VIEWER ================= -->
+    <section class="section viewer-section" id="viewer">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">02 · Interactive 3D</p>
+          <h2>Orbit the exported GLB files</h2>
+          <p class="section-sub">
+            These are the generated scenes from those runs, exported by Blender and loaded live with three.js in
+            your browser. Drag to orbit, scroll or pinch to zoom.
+          </p>
+        </div>
+
+        <div class="viewer-shell">
+          <div class="viewer-stage" id="viewerStage">
+            <canvas id="viewerCanvas" tabindex="0" aria-label="Interactive 3D view of the selected generated scene"></canvas>
+            <div class="viewer-tabs" id="viewerTabs" role="tablist" aria-label="Choose a generated model"></div>
+            <div class="viewer-badge" id="viewerBadge">GLB · glTF 2.0</div>
+            <div class="viewer-loading" id="viewerLoading" hidden>
+              <div class="viewer-spinner" aria-hidden="true"></div>
+              <span id="viewerLoadingText">Loading model…</span>
+            </div>
+            <div class="viewer-fallback" id="viewerFallback" hidden>
+              <p id="viewerFallbackText">WebGL is not available in this browser.</p>
+            </div>
+            <div class="viewer-hint" aria-hidden="true">Drag to orbit · Scroll to zoom · Right-drag to pan</div>
+          </div>
+
+          <aside class="viewer-info">
+            <p class="eyebrow">Now viewing</p>
+            <h3 id="viewerTitle">Loading…</h3>
+            <p class="viewer-blurb" id="viewerBlurb"></p>
+            <dl class="viewer-stats" id="viewerStats"></dl>
+            <div class="viewer-controls">
+              <label class="switch">
+                <input type="checkbox" id="autoRotate" checked />
+                <span class="switch-ui" aria-hidden="true"></span>
+                <span>Auto-rotate</span>
+              </label>
+              <button class="btn small ghost" id="resetView" type="button">Reset view</button>
+            </div>
+            <a class="btn small primary" id="viewerDownload" href="#" download>Download this .glb</a>
+            <p class="viewer-note">
+              glTF cannot carry Blender's procedural shaders, so the viewer loads a flattened-colour export of the
+              same scene and the full Cycles / EEVEE render above shows the real shading. The download button gives
+              you Blender's original <code>scene.glb</code>.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PIPELINE ================= -->
+    <section class="section" id="pipeline">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">03 · Pipeline</p>
+          <h2>From a brief to a finished render</h2>
+          <p class="section-sub">Every number here comes from the three runs in this site's gallery.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">1</span>
+            <h3>Author</h3>
+            <p>The brief goes to <code>api.subq.ai/v1/chat/completions</code> with <code>subq-savant-latest</code>, <code>reasoning_effort: max</code> and <code>max_tokens: 128000</code>. Savant writes one complete procedural <code>bpy</code> script.</p>
+            <p class="step-metric">76k to 95k reasoning tokens per pass</p>
+          </li>
+          <li class="step">
+            <span class="step-num">2</span>
+            <h3>Validate</h3>
+            <p>The reply is parsed as Python and scanned before Blender starts: no network, no file writes, no <code>eval</code>, no render or save calls. Violations go straight back as a repair request.</p>
+            <p class="step-metric"><code>studio/blender_runner.py</code></p>
+          </li>
+          <li class="step">
+            <span class="step-num">3</span>
+            <h3>Build and render</h3>
+            <p><code>render_harness.py</code> runs inside headless Blender 5.3.1: it executes the script, saves <code>scene.blend</code>, exports <code>scene.glb</code> and renders the still at the chosen size.</p>
+            <p class="step-metric">Cycles CPU or EEVEE · 48 samples in these runs</p>
+          </li>
+          <li class="step">
+            <span class="step-num">4</span>
+            <h3>Art-direct</h3>
+            <p>The PNG goes back to Savant as an image. It critiques composition, lighting, materials and detail, then rewrites the whole scene for the next pass.</p>
+            <p class="step-metric">149 → 195 objects on the orrery · 86 → 126 on the grove</p>
+          </li>
+          <li class="step">
+            <span class="step-num">5</span>
+            <h3>Finalize</h3>
+            <p>The last successful pass becomes <code>final/hero.png</code>, <code>final/scene.blend</code>, <code>final/scene.glb</code> and <code>final/scene.py</code>. Failed rounds stay in the record and never overwrite a good render.</p>
+            <p class="step-metric">Per-pass artifacts kept under <code>rounds/round-NN/</code></p>
+          </li>
+        </ol>
+
+        <div class="pipeline-grid">
+          <article class="panel log-panel">
+            <h3 class="panel-title">What a hero run looks like</h3>
+            <pre class="code-block" tabindex="0" aria-label="Studio log from the 1920x1080 orrery run"><code><span class="c-dim">[18:00:07]</span> Started subq-savant-latest at max effort: 2 render(s) planned at 1920x1080 (hero)
+<span class="c-dim">[18:00:07]</span> Round 1/2 - Concept: asking subq-savant-latest (max effort) to design the scene
+<span class="c-dim">[18:08:32]</span> subq-savant-latest replied in 505.12s (102738 output tokens, 84550 reasoning tokens)
+<span class="c-dim">[18:08:32]</span> Blender: building the scene and rendering 1920x1080 (attempt 1, up to 1200s)
+<span class="c-dim">[18:09:56]</span> Round 1 render saved in 84.06s total (81.24s render, CYCLES, 149 objects)
+<span class="c-dim">[18:09:56]</span> Round 2/2 - Art-direction pass 1: asking subq-savant-latest (max effort) to study the render and rewrite the scene
+<span class="c-dim">[18:19:28]</span> subq-savant-latest replied in 571.98s (115426 output tokens, 89081 reasoning tokens)
+<span class="c-dim">[18:19:28]</span> Blender: building the scene and rendering 1920x1080 (attempt 1, up to 1200s)
+<span class="c-dim">[18:22:56]</span> Round 2 render saved in 208.18s total (204.13s render, CYCLES, 195 objects)
+<span class="c-dim">[18:22:56]</span> Done. Final image from round 2 saved to final/hero.png (2 model calls, 218164 output tokens, 173631 reasoning tokens, 1369.7s total)</code></pre>
+          </article>
+
+          <article class="panel repair-panel">
+            <h3 class="panel-title">The repair loop, caught in the act</h3>
+            <p>
+              The first quick run produced a 1,082-line script that crashed in Blender with
+              <code>TypeError: make_box() got an unexpected keyword argument 'bevel_segments'</code>.
+              The traceback went back to Savant, which fixed the helper and returned the full script in
+              <strong>83.52&nbsp;seconds</strong>. The same run then rendered 159 objects in Cycles and finished clean.
+            </p>
+            <div class="repair-flow" aria-label="Repair loop">
+              <span class="pill err">Blender exit 1</span>
+              <span class="arrow" aria-hidden="true">→</span>
+              <span class="pill">traceback to Savant</span>
+              <span class="arrow" aria-hidden="true">→</span>
+              <span class="pill">full script rewritten</span>
+              <span class="arrow" aria-hidden="true">→</span>
+              <span class="pill ok">render saved</span>
+            </div>
+            <p class="small muted">Up to 2 repair attempts per round are automatic. Static violations (forbidden imports, render or save calls, syntax errors) take the same path before Blender is even launched.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RUN LOCALLY ================= -->
+    <section class="section local-section" id="local">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">04 · Run the full studio</p>
+          <h2>Generation runs on your machine</h2>
+        </div>
+
+        <blockquote class="honest-note">
+          <strong>This Vercel site is the static showcase and glTF viewer.</strong> It does not run Blender and it does
+          not call the SubQ API. The generator is a local Python app in the repository: it needs Blender and your own
+          <code>SUBQ_API_KEY</code> on the machine that does the rendering.
+        </blockquote>
+
+        <div class="local-grid">
+          <div class="local-steps">
+            <div class="local-step">
+              <span class="step-num">1</span>
+              <div>
+                <h3>Install Blender 5.3 (ARM64 build on Windows on Arm)</h3>
+                <pre class="code-block small" tabindex="0"><code>winget install BlenderFoundation.Blender</code></pre>
+              </div>
+            </div>
+            <div class="local-step">
+              <span class="step-num">2</span>
+              <div>
+                <h3>Install the two Python dependencies</h3>
+                <pre class="code-block small" tabindex="0"><code>python -m pip install -r requirements.txt</code></pre>
+              </div>
+            </div>
+            <div class="local-step">
+              <span class="step-num">3</span>
+              <div>
+                <h3>Check the key, the API and Blender</h3>
+                <pre class="code-block small" tabindex="0"><code>python -m studio doctor</code></pre>
+              </div>
+            </div>
+            <div class="local-step">
+              <span class="step-num">4</span>
+              <div>
+                <h3>Open the studio UI</h3>
+                <pre class="code-block small" tabindex="0"><code>python -m studio serve --open</code></pre>
+                <p class="small muted">Serves the local studio on <code>http://127.0.0.1:8777</code> and opens it in your browser. On Windows you can also double-click <code>start_studio.cmd</code>.</p>
+              </div>
+            </div>
+            <div class="local-step">
+              <span class="step-num">5</span>
+              <div>
+                <h3>Or generate straight from the command line</h3>
+                <pre class="code-block small" tabindex="0"><code>python -m studio generate "A brass clockwork orrery on an astronomer's desk by candlelight" --rounds 1 --quality hero</code></pre>
+              </div>
+            </div>
+          </div>
+
+          <aside class="panel local-status-panel">
+            <p class="eyebrow">Local studio address</p>
+            <h3>http://127.0.0.1:8777</h3>
+            <p class="small muted">
+              When you run the studio on your machine it serves its interface at this address. This showcase is a
+              static deployment, so it cannot probe your computer from the cloud: start the studio, then open the
+              address.
+            </p>
+            <div class="local-status-actions">
+              <a class="btn small primary" id="openLocalStudio" href="http://127.0.0.1:8777/" target="_blank" rel="noopener">Open local studio</a>
+              <a class="btn small ghost" href="https://github.com/devtechedge/subq-blender-studio#quick-start" target="_blank" rel="noopener">Read the quick start</a>
+            </div>
+            <hr class="sep" />
+            <p class="eyebrow">Requirements</p>
+            <ul class="req-list">
+              <li><strong>Blender 5.3.1</strong> (Windows ARM64 build works headless; Cycles CPU or EEVEE)</li>
+              <li><strong>Python 3.12</strong> with <code>requests</code> and <code>Pillow</code></li>
+              <li><strong>SUBQ_API_KEY</strong> in the environment, Windows user environment, or <code>~/.dsh/.credentials.yaml</code></li>
+              <li><strong>Time:</strong> 10 to 23 minutes per run at max effort</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="28" height="28" fill="none">
+            <rect x="1" y="1" width="46" height="46" rx="13" fill="#151a21" stroke="rgba(255,255,255,0.12)" />
+            <path d="M24 8l13 7.5v15L24 38 11 30.5v-15L24 8z" stroke="#ff9a45" stroke-width="2" stroke-linejoin="round" />
+            <path d="M11 15.5L24 23l13-7.5M24 23v15" stroke="#ff9a45" stroke-width="2" stroke-linejoin="round" />
+            <circle cx="24" cy="23" r="3.2" fill="#ffb86b" />
+          </svg>
+        </span>
+        <div>
+          <div class="footer-title">SubQ × Blender Studio</div>
+          <div class="footer-sub">Procedural 3D scenes authored and art-directed by SubQ Savant, rendered with Blender 5.3.1.</div>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span>MIT License · © 2026 devtechedge</span>
+        <span>Showcase frontend on Vercel · generator runs locally</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
