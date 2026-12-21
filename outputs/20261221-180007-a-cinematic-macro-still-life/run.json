@@ -1,0 +1,237 @@
+{
+  "id": "20261221-180007-a-cinematic-macro-still-life",
+  "app": "SubQ Blender Studio",
+  "app_version": "1.0.0",
+  "prompt": "A cinematic macro still life of an antique brass orrery on a mahogany astronomer's desk at night: engraved interlocking gears, tiny planets on gilded arms, a glass dome catching candlelight, a leather-bound journal, a brass magnifying glass, and a warm candle on the left with cool moonlight through a tall window on the right. Polished brass, dark walnut, amber glass, worn leather. Dramatic chiaroscuro lighting, shallow depth of field, dust motes, photorealistic, ultra-detailed.",
+  "status": "done",
+  "stage": "done",
+  "created_at": "2026-12-21T18:00:07+05:30",
+  "updated_at": "2026-12-21T18:22:56+05:30",
+  "started_at": "2026-12-21T18:00:07+05:30",
+  "finished_at": "2026-12-21T18:22:56+05:30",
+  "elapsed_s": 1369.7,
+  "config": {
+    "model": "subq-savant-latest",
+    "effort": "max",
+    "rounds": 1,
+    "quality": "hero",
+    "width": 1920,
+    "height": 1080,
+    "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+    "base_url": "https://api.subq.ai/v1"
+  },
+  "rounds": [
+    {
+      "index": 1,
+      "kind": "concept",
+      "title": "Concept",
+      "status": "ok",
+      "started_at": "2026-12-21T18:00:07+05:30",
+      "finished_at": "2026-12-21T18:09:56+05:30",
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-21T18:00:07+05:30",
+          "status": "ok",
+          "latency_s": 505.12,
+          "usage": {
+            "prompt_tokens": 2275,
+            "completion_tokens": 102738,
+            "reasoning_tokens": 84550,
+            "total_tokens": 105013
+          },
+          "response_id": "chatcmpl-mxx960va_wspnsp",
+          "finish_reason": "stop",
+          "scene_py": "rounds/round-01/scene.py",
+          "blender_returncode": 0,
+          "blender_elapsed_s": 84.06,
+          "finished_at": "2026-12-21T18:09:56+05:30"
+        }
+      ],
+      "usage": {
+        "calls": 1,
+        "prompt_tokens": 2275,
+        "completion_tokens": 102738,
+        "reasoning_tokens": 84550,
+        "total_tokens": 105013
+      },
+      "render": "rounds/round-01/render.png",
+      "blend": "rounds/round-01/scene.blend",
+      "glb": "rounds/round-01/scene.glb",
+      "scene_py": "rounds/round-01/scene.py",
+      "log": "rounds/round-01/blender.log",
+      "render_s": 81.24,
+      "blender_elapsed_s": 84.06,
+      "stats": {
+        "engine": "CYCLES",
+        "camera": "HeroCam",
+        "lens_mm": 42.0,
+        "objects": 149,
+        "meshes": 136,
+        "materials": 29,
+        "lights": 4,
+        "render_size": [
+          1920,
+          1080
+        ],
+        "cycles_samples": 48,
+        "cycles_denoise": true
+      },
+      "error": "",
+      "total_s": 589.24
+    },
+    {
+      "index": 2,
+      "kind": "refine",
+      "title": "Art-direction pass 1",
+      "status": "ok",
+      "started_at": "2026-12-21T18:09:56+05:30",
+      "finished_at": "2026-12-21T18:22:56+05:30",
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-21T18:09:56+05:30",
+          "status": "ok",
+          "latency_s": 571.98,
+          "usage": {
+            "prompt_tokens": 21121,
+            "completion_tokens": 115426,
+            "reasoning_tokens": 89081,
+            "total_tokens": 136547
+          },
+          "response_id": "chatcmpl-mxx9in5a_kvbx93",
+          "finish_reason": "stop",
+          "scene_py": "rounds/round-02/scene.py",
+          "blender_returncode": 0,
+          "blender_elapsed_s": 208.18,
+          "finished_at": "2026-12-21T18:22:56+05:30"
+        }
+      ],
+      "usage": {
+        "calls": 1,
+        "prompt_tokens": 21121,
+        "completion_tokens": 115426,
+        "reasoning_tokens": 89081,
+        "total_tokens": 136547
+      },
+      "render": "rounds/round-02/render.png",
+      "blend": "rounds/round-02/scene.blend",
+      "glb": "rounds/round-02/scene.glb",
+      "scene_py": "rounds/round-02/scene.py",
+      "log": "rounds/round-02/blender.log",
+      "render_s": 204.13,
+      "blender_elapsed_s": 208.18,
+      "stats": {
+        "engine": "CYCLES",
+        "camera": "HeroCam",
+        "lens_mm": 42.0,
+        "objects": 195,
+        "meshes": 176,
+        "materials": 38,
+        "lights": 6,
+        "render_size": [
+          1920,
+          1080
+        ],
+        "cycles_samples": 48,
+        "cycles_denoise": true
+      },
+      "error": "",
+      "total_s": 780.43
+    }
+  ],
+  "final": {
+    "round": 2,
+    "title": "Art-direction pass 1",
+    "render": "final/hero.png",
+    "blend": "final/scene.blend",
+    "glb": "final/scene.glb",
+    "scene_py": "final/scene.py",
+    "stats": {
+      "engine": "CYCLES",
+      "camera": "HeroCam",
+      "lens_mm": 42.0,
+      "objects": 195,
+      "meshes": 176,
+      "materials": 38,
+      "lights": 6,
+      "render_size": [
+        1920,
+        1080
+      ],
+      "cycles_samples": 48,
+      "cycles_denoise": true
+    },
+    "render_s": 204.13
+  },
+  "usage": {
+    "calls": 2,
+    "prompt_tokens": 23396,
+    "completion_tokens": 218164,
+    "reasoning_tokens": 173631,
+    "total_tokens": 241560
+  },
+  "events": [
+    {
+      "t": "18:00:07",
+      "kind": "info",
+      "message": "Started subq-savant-latest at max effort: 2 render(s) planned at 1920x1080 (hero)",
+      "elapsed_s": 0.0
+    },
+    {
+      "t": "18:00:07",
+      "kind": "info",
+      "message": "Round 1/2 - Concept: asking subq-savant-latest (max effort) to design the scene",
+      "elapsed_s": 0.0
+    },
+    {
+      "t": "18:08:32",
+      "kind": "info",
+      "message": "subq-savant-latest replied in 505.12s (102738 output tokens, 84550 reasoning tokens)",
+      "elapsed_s": 505.1
+    },
+    {
+      "t": "18:08:32",
+      "kind": "info",
+      "message": "Blender: building the scene and rendering 1920x1080 (attempt 1, up to 1200s)",
+      "elapsed_s": 505.2
+    },
+    {
+      "t": "18:09:56",
+      "kind": "success",
+      "message": "Round 1 render saved in 84.06s total (81.24s render, CYCLES, 149 objects)",
+      "elapsed_s": 589.3
+    },
+    {
+      "t": "18:09:56",
+      "kind": "info",
+      "message": "Round 2/2 - Art-direction pass 1: asking subq-savant-latest (max effort) to study the render and rewrite the scene",
+      "elapsed_s": 589.3
+    },
+    {
+      "t": "18:19:28",
+      "kind": "info",
+      "message": "subq-savant-latest replied in 571.98s (115426 output tokens, 89081 reasoning tokens)",
+      "elapsed_s": 1161.4
+    },
+    {
+      "t": "18:19:28",
+      "kind": "info",
+      "message": "Blender: building the scene and rendering 1920x1080 (attempt 1, up to 1200s)",
+      "elapsed_s": 1161.5
+    },
+    {
+      "t": "18:22:56",
+      "kind": "success",
+      "message": "Round 2 render saved in 208.18s total (204.13s render, CYCLES, 195 objects)",
+      "elapsed_s": 1369.7
+    },
+    {
+      "t": "18:22:56",
+      "kind": "success",
+      "message": "Done. Final image from round 2 saved to final/hero.png (2 model calls, 218164 output tokens, 173631 reasoning tokens, 1369.7s total)",
+      "elapsed_s": 1369.7
+    }
+  ],
+  "error": ""
+}
