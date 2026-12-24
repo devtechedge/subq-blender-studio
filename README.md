@@ -61,7 +61,7 @@ Every image below is a real Blender render produced by a studio run.
 
 ## Quick start
 
-Requirements: Blender 4.3 or newer (tested on 5.3.1), Python 3.10+ with `requests` and `Pillow`, and a `SUBQ_API_KEY`.
+Requirements: Blender 4.3 or newer (tested on 5.3.1), Python 3.11+ with `requests` and `Pillow`, and a `SUBQ_API_KEY`.
 
 ```powershell
 # 1. Install Blender (winget resolves the ARM64 MSI on Windows on Arm)
